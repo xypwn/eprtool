@@ -170,9 +170,12 @@ def get_font_mono() -> imgui.ImFont:
     assert isinstance(_imgui_font_mono, imgui.ImFont)
     return _imgui_font_mono
 
+def is_frozen() -> bool:
+    return getattr(sys, "frozen", False)
+
 def get_root_dir() -> Path:
     """Returns the resource root directory"""
-    if getattr(sys, "frozen", False):
+    if is_frozen():
         return Path(getattr(sys, "_MEIPASS"))  # noqa: B009
     else:
         return Path(__file__).parent.parent
