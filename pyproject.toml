@@ -37,7 +37,7 @@ package-dir = {"" = "src"}
 where = ["src"]
 
 [tool.setuptools.package-data]
-"common.res" = ["*"]
+"common.res" = ["**"]
 
 [project.gui-scripts]
 eprtool = "eprtool:main"
