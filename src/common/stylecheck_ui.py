@@ -63,7 +63,7 @@ class CodeViewer:
         te = imgui_cte.TextEditor()
         te.set_read_only_enabled(True)
         te.set_show_mini_map_enabled(True)
-        te.set_language(imgui_cte.TextEditor.Language.python())
+        te.set_language(imgui_cte.TextEditor.lookup_language("python"))
         
         self.te: imgui_cte.TextEditor = te
         self._files: dict[str, str] = {}
